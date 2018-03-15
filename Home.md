@@ -21,5 +21,5 @@ This video streaming device works by:
 * Sending the compressed bytes from a server to a client using socket.
 * Uncompressing the byte file.
 * Decoding the uncompresses bytes into an image.
-* Displaying the image, acting as one frame of a video stream.
+* Displaying the image, representing one frame of a video stream.
 
