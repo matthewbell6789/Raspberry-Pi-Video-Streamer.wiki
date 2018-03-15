@@ -23,13 +23,11 @@ send(_bytes_) - Send data to the socket. The socket must be connected to a remot
 
 From the gzip library, the programs use the functions:
 
-compress()
+compress(_data_) - Compress the _data_, returning a bytes object containing the compressed data.
 
-decompress()
+decompress(_data_) - Decompress the _data_, returning a bytes object containing the uncompressed data.
 
-open()
-
-write()
+open(_filename_, mode='rb') - Open a gzip-compressed file in binary or text mode, returning a file object. The _filename_ argument can be an actual filename (a str or bytes object), or an existing file object to read from or write to. The _mode_ argument can be any of 'r', 'rb', 'a', 'ab', 'w', 'wb', 'x' or 'xb' for binary mode, or 'rt', 'at', 'wt', or 'xt' for text mode. The default is 'rb'.
 
 ## base64
 
