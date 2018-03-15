@@ -13,15 +13,16 @@ send()
 
 recv()
 
-connect()
-
-The program also uses the objects:
+The program also uses the object methods:
 
 accept() - Accept a connection. The socket must be bound to an address and listening for connections. The object returns (_conn_, _address_) where _conn_ is a socket object about to send and receive connections and _address_ is the address bound to the socket at the other end of the connection.
 
 bind(_address_) - Bind the socket to the _address_. 
 
-socket.connect(_address_) - Connect to a remote socket at _address_.
+connect(_address_) - Connect to a remote socket at _address_.
+
+listen([backlog]) - Enable a server to accept connections. If _backlog_ is specified, it must be at least 0 (if it is lower, it is set to 0); it specifies the number of unaccepted connections that the system will allow before refusing new connections. If not specified, a default reasonable value is chosen.
+
 
 ## gzip
 
