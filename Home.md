@@ -1,4 +1,4 @@
-# Welcome to the Raspberry Pi Video Streamer wiki!
+ # Raspberry Pi Video Streamer
 
 
 
