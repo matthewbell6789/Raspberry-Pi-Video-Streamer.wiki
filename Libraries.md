@@ -58,7 +58,7 @@ This library provides a pure Python interface to the Raspberry Pi camera module.
 
 picamera.capture(_output_, _resize=None_, _quality=85_) - This function captures an image and stores it in _output_. The _resize_ argument must be a two element tuple that specifies the width and height of the image. The _quality_ argument defines the quality of the jpeg encoder as an integer from 1 to 100. _Quality_ is set at 85 by default.
 
-## Pillow
+## Pillow [6]
 
 Pillow is a python imaging library. The program uses the _Image_ module to open and load images.
 
