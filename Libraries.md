@@ -17,7 +17,7 @@ listen([_backlog_]) - Enable a server to accept connections. If _backlog_ is spe
 
 recv(_bufsize_) - Receive data from the socket. The return value is a bytes object representing the data received. For best match with hardware and network realities, the value of _bufsize_ should be a relatively small power of 2, for example, 4096.
 
-send(_bytes_) Send data to the socket. The socket must be connected to a remote socket.
+send(_bytes_) - Send data to the socket. The socket must be connected to a remote socket.
 
 ## gzip
 
