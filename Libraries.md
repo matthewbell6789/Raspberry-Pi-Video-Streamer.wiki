@@ -5,15 +5,7 @@ This project utilizes several libraries, four internal libraries as part of Pyth
 
 The socket library is used for as a low-level network interface.
 
-From the socket library, the programs use the functions:
-
-listen()
-
-send()
-
-recv()
-
-The program also uses the object methods:
+From the socket library, the program uses the following object methods:
 
 accept() - Accept a connection. The socket must be bound to an address and listening for connections. The object returns (_conn_, _address_) where _conn_ is a socket object about to send and receive connections and _address_ is the address bound to the socket at the other end of the connection.
 
@@ -21,8 +13,11 @@ bind(_address_) - Bind the socket to the _address_.
 
 connect(_address_) - Connect to a remote socket at _address_.
 
-listen([backlog]) - Enable a server to accept connections. If _backlog_ is specified, it must be at least 0 (if it is lower, it is set to 0); it specifies the number of unaccepted connections that the system will allow before refusing new connections. If not specified, a default reasonable value is chosen.
+listen([_backlog_]) - Enable a server to accept connections. If _backlog_ is specified, it must be at least 0 (if it is lower, it is set to 0); it specifies the number of unaccepted connections that the system will allow before refusing new connections. If not specified, a default reasonable value is chosen.
 
+recv(_bufsize_) - Receive data from the socket. The return value is a bytes object representing the data received. For best match with hardware and network realities, the value of _bufsize_ should be a relatively small power of 2, for example, 4096.
+
+send(_bytes_) Send data to the socket. The socket must be connected to a remote socket.
 
 ## gzip
 
