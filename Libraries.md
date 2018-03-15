@@ -3,7 +3,7 @@ This project utilizes several libraries, four internal libraries as part of Pyth
 # Internal Libraries
 ## socket [1]
 
-The socket library is used for as a low-level network interface.
+The socket library is used for as a low-level network interface. It is used to connect the raspberry pi and computer in order to transmit data.
 
 ### From the socket library, the program uses the following object methods:
 
@@ -21,7 +21,9 @@ send(_bytes_) - Send data to the socket. The socket must be connected to a remot
 
 ## gzip [2]
 
-From the gzip library, the programs use the functions:
+The gzip module is used as an interface to compress and decompress files.
+
+### From the gzip library, the programs use the functions:
 
 compress(_data_) - Compress the _data_, returning a bytes object containing the compressed data.
 
@@ -31,7 +33,9 @@ open(_filename_, _mode='rb'_) - Open a gzip-compressed file in binary or text mo
 
 ## base64
 
-From the base64 library, the programs use the functions:
+The base64 module provides functions for encoding binary data to printable ASCII characters and decoding such encodings back to binary data. 
+
+### From the base64 library, the programs use the functions:
 
 decodebytes(_s_) - Decode the bytes-like object _s_, which must contain one or more lines of base64 encoded data, and return the decoded bytes.
 
@@ -39,7 +43,9 @@ encodebytes(_s_) - Encode the bytes-like object _s_, which can contain arbitrary
 
 ## sys
 
-From the sys library, the programs use the function:
+The sys module provides access to some variables used or maintained by the interpreter and to functions that interact strongly with the interpreter.
+
+### From the sys library, the programs use the function:
 
 getsizeof(_object_) - Return the size of an _object_ in bytes. The object can be any type of object.
 
