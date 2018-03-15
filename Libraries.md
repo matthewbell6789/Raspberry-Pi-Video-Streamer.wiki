@@ -2,9 +2,33 @@ This project utilizes several libraries, four internal libraries as part of Pyth
 
 # Internal Libraries
 ## socket
-## sys
+
+From the socket library, the programs use the functions:
+bind(address)
+listen()
+accept()
+send()
+recv()
+
 ## gzip
+
+From the gzip library, the programs use the functions:
+compress()
+decompress()
+open()
+write()
+
 ## base64
+
+From the base64 library, the programs use the functions:
+decodebytes()
+encodebytes()
+
+## sys
+
+From the sys library, the programs use the function:
+getsizeof()
+
 
 # External Libraries
 ## picamera
