@@ -3,17 +3,25 @@ This project utilizes several libraries, four internal libraries as part of Pyth
 # Internal Libraries
 ## socket
 
+The socket library is used for as a low-level network interface.
+
 From the socket library, the programs use the functions:
 
-bind(address)
-
 listen()
-
-accept()
 
 send()
 
 recv()
+
+connect()
+
+The program also uses the objects:
+
+accept() - Accept a connection. The socket must be bound to an address and listening for connections. The object returns (conn, address) where _conn _ is a socket object about to send and receive connections and _address_ is the address bound to the socket at the other end of the connection.
+
+bind(address) - Bind the socket to the address. 
+
+
 
 ## gzip
 
