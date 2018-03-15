@@ -5,7 +5,7 @@ This project utilizes several libraries, four internal libraries as part of Pyth
 
 The socket library is used for as a low-level network interface.
 
-From the socket library, the program uses the following object methods:
+###From the socket library, the program uses the following object methods:
 
 accept() - Accept a connection. The socket must be bound to an address and listening for connections. The object returns (_conn_, _address_) where _conn_ is a socket object about to send and receive connections and _address_ is the address bound to the socket at the other end of the connection.
 
