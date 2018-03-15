@@ -38,9 +38,21 @@ encodebytes()
 ## sys
 
 From the sys library, the programs use the function:
+
 getsizeof()
 
 
 # External Libraries
 ## picamera
+
+Form the picamera library, the programs use the function:
+
+capture()
+
 ## Pillow
+
+From the Pillow library, the programs use the function:
+
+ open()
+
+show()
