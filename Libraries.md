@@ -50,11 +50,13 @@ The sys module provides access to some variables used or maintained by the inter
 getsizeof(_object_) - Return the size of an _object_ in bytes. The object can be any type of object.
 
 # External Libraries
-## picamera
+## picamera [5]
 
-Form the picamera library, the programs use the function:
+This library provides a pure Python interface to the Raspberry Pi camera module.
 
-capture()
+### Form the picamera library, the programs calls the picamera.PiCamera() class and uses the function:
+
+capture(_output_, _resize=None_, _quality=85_) - This function captures an image and stores it in _output_. The _resize_ argument must be a two element tuple that specifies the width and height of the image. The _quality_ argument defines the quality of the jpeg encoder as an integer from 1 to 100. _Quality_ is set at 85 by default.
 
 ## Pillow
 
