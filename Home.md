@@ -1,6 +1,6 @@
  # Raspberry Pi Video Streamer
 
-The goal of this project was to use a Raspberry Pi and Raspberry Pi V2 Camera Module to stream video to a computer over Wifi.
+The goal of this project was to use a Raspberry Pi and Raspberry Pi V2 Camera Module to stream video to a computer over Wifi using Python.
 
 ## What uses are there for a wireless video streaming device?
 
@@ -18,7 +18,7 @@ This video streaming device works by:
 * Taking a photo using the Raspberry Pi Camera Module.
 * Encoding that photo into a file of bytes using the base64 library.
 * Compressing the byte file using the gzip library.
-* Sending the compressed bytes using socket.
+* Sending the compressed bytes from a server to a client using socket.
 * Uncompressing the byte file.
 * Decoding the uncompresses bytes into an image.
 * Displaying the image, acting as one frame of a video stream.
