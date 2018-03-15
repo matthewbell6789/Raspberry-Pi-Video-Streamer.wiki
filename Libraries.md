@@ -31,7 +31,7 @@ decompress(_data_) - Decompress the _data_, returning a bytes object containing 
 
 open(_filename_, _mode='rb'_) - Open a gzip-compressed file in binary or text mode, returning a file object. The _filename_ argument can be an actual filename (a str or bytes object), or an existing file object to read from or write to. The _mode_ argument can be any of 'r', 'rb', 'a', 'ab', 'w', 'wb', 'x' or 'xb' for binary mode, or 'rt', 'at', 'wt', or 'xt' for text mode. The default is 'rb'.
 
-## base64
+## base64 [3]
 
 The base64 module provides functions for encoding binary data to printable ASCII characters and decoding such encodings back to binary data. 
 
@@ -41,7 +41,7 @@ decodebytes(_s_) - Decode the bytes-like object _s_, which must contain one or m
 
 encodebytes(_s_) - Encode the bytes-like object _s_, which can contain arbitrary binary data, and return bytes containing the base64-encoded data.
 
-## sys
+## sys [4]
 
 The sys module provides access to some variables used or maintained by the interpreter and to functions that interact strongly with the interpreter.
 
