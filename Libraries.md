@@ -17,11 +17,11 @@ connect()
 
 The program also uses the objects:
 
-accept() - Accept a connection. The socket must be bound to an address and listening for connections. The object returns (conn, address) where _conn _ is a socket object about to send and receive connections and _address_ is the address bound to the socket at the other end of the connection.
+accept() - Accept a connection. The socket must be bound to an address and listening for connections. The object returns (_conn_, _address_) where _conn_ is a socket object about to send and receive connections and _address_ is the address bound to the socket at the other end of the connection.
 
-bind(address) - Bind the socket to the address. 
+bind(_address_) - Bind the socket to the _address_. 
 
-
+socket.connect(_address_) - Connect to a remote socket at _address_.
 
 ## gzip
 
