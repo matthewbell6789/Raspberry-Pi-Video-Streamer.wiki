@@ -1,7 +1,7 @@
 This project utilizes several libraries, four internal libraries as part of Python 3.6, and two external libraries. This section will go over the parts of each library that are used in the Python code.
 
 # Internal Libraries
-## socket
+## socket [1]
 
 The socket library is used for as a low-level network interface.
 
@@ -19,7 +19,7 @@ recv(_bufsize_) - Receive data from the socket. The return value is a bytes obje
 
 send(_bytes_) - Send data to the socket. The socket must be connected to a remote socket.
 
-## gzip
+## gzip [2]
 
 From the gzip library, the programs use the functions:
 
