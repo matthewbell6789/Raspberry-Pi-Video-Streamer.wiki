@@ -12,8 +12,14 @@ There are a lot of potential uses for a wireless video streaming device, namely:
 
 All of these options would be a great use for a small wireless video streaming device.
 
-1. Inspiration
-2. Specification
-3. Libraries
-4. Flow Chart
-5. Operation
+## How does this device work?
+
+This video streaming device works by:
+* Taking a photo using the Raspberry Pi Camera Module.
+* Encoding that photo into a file of bytes using the base64 library.
+* Compressing the byte file using the gzip library.
+* Sending the compressed bytes using socket.
+* Uncompressing the byte file.
+* Decoding the uncompresses bytes into an image.
+* Displaying the image, acting as one frame of a video stream.
+
