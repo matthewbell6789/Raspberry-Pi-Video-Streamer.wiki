@@ -33,16 +33,15 @@ open(_filename_, _mode='rb'_) - Open a gzip-compressed file in binary or text mo
 
 From the base64 library, the programs use the functions:
 
-decodebytes()
+decodebytes(_s_) - Decode the bytes-like object _s_, which must contain one or more lines of base64 encoded data, and return the decoded bytes.
 
-encodebytes()
+encodebytes(_s_) - Encode the bytes-like object _s_, which can contain arbitrary binary data, and return bytes containing the base64-encoded data.
 
 ## sys
 
 From the sys library, the programs use the function:
 
-getsizeof()
-
+getsizeof(_object_) - Return the size of an _object_ in bytes. The object can be any type of object.
 
 # External Libraries
 ## picamera
