@@ -23,7 +23,7 @@ This video streaming device works by:
 * Decoding the uncompresses bytes into an image.
 * Displaying the image, representing one frame of a video stream.
 
-## Demo Video
+## Video Demo
 
 https://www.youtube.com/watch?v=qsVpvSTfRnY
 
