@@ -6,6 +6,6 @@
 
 [4] https://docs.python.org/3.6/library/sys.html
 
-[5] https://picamera.readthedocs.io/en/release-1.13/api_camera.html#piresolution
+[5] https://picamera.readthedocs.io/en/release-1.13/index.html
 
 [6] https://pillow.readthedocs.io/en/latest/index.html
