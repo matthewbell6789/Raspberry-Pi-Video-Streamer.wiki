@@ -1,1 +1,1 @@
-This is where i say why i should get a good grade
+My added value to this project is the coding of the server.py and client.py files.
