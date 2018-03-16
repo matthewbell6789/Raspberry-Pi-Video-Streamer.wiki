@@ -67,3 +67,20 @@ Pillow is a python imaging library. The program uses the _Image_ module to open 
 PIL.Image.open(_fp_) - The argument _fp_ is the filename. The function returns an Image object.
 
 Image.show() - Displays the Image object and opens it in the given operating systems default image viewer.
+
+## Library References
+
+[1] https://docs.python.org/3.6/library/socket.html#module-socket
+
+[2] https://docs.python.org/3.6/library/gzip.html#module-gzip
+
+[3] https://docs.python.org/3.6/library/base64.html
+
+[4] https://docs.python.org/3.6/library/sys.html
+
+[5] https://picamera.readthedocs.io/en/release-1.13/index.html
+
+[6] https://pillow.readthedocs.io/en/latest/index.html
+
+
+
