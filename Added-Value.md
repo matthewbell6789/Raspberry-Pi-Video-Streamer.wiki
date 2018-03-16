@@ -1,1 +1,1 @@
-This is where I explain why i should get an A
+This is where i say why i should get a good grade
