@@ -68,6 +68,9 @@ PIL.Image.open(_fp_) - The argument _fp_ is the filename. The function returns a
 
 Image.show() - Displays the Image object and opens it in the given operating systems default image viewer.
 
+
+
+
 ## Library References
 
 [1] https://docs.python.org/3.6/library/socket.html#module-socket
