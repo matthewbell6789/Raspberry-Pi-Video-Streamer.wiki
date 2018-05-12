@@ -2,7 +2,7 @@ My added value to this project is the coding of the server.py and client.py file
 
 # Learning the Libraries
 
-### Picamera
+## Picamera
 
 The first library I tested was the picamera library. I used this library to take a picture using the Raspberry Pi V2 Camera Module. I wanted to be able to chose the type of image file I was creating, the resolution of the camera, and the compression, where applicable. This lead me to the _picamera.capture()_ function. With this function I was able to store images as .jpeg, chose a custom resolution and pick the quality of the .jpeg's encoding. Being able to chose the resolution and the quality of the encoding were critical in keeping the size of the .jpeg small.
 
