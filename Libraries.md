@@ -68,7 +68,7 @@ PIL.Image.open(_fp_) - The argument _fp_ is the filename. The function returns a
 
 Image.show() - Displays the Image object and opens it in the given operating systems default image viewer.
 
-## Pygame (added for final)
+## Pygame [7] (added for final)
 
 
 
@@ -87,5 +87,4 @@ Image.show() - Displays the Image object and opens it in the given operating sys
 
 [6] https://pillow.readthedocs.io/en/latest/index.html
 
-
-
+[7] https://www.pygame.org/docs/
