@@ -19,7 +19,7 @@ socket.recv(_bufsize_) - Receive data from the socket. The return value is a byt
 
 socket.send(_bytes_) - Send data to the socket. The socket must be connected to a remote socket.
 
-## gzip [2]
+## gzip [2] (only used in midterm)
 
 The gzip module is used as an interface to compress and decompress files.
 
@@ -31,7 +31,7 @@ gzip.decompress(_data_) - Decompress the _data_, returning a bytes object contai
 
 gzip.open(_filename_, _mode='rb'_) - Open a gzip-compressed file in binary or text mode, returning a file object. The _filename_ argument can be an actual filename (a str or bytes object), or an existing file object to read from or write to. The _mode_ argument can be any of 'r', 'rb', 'a', 'ab', 'w', 'wb', 'x' or 'xb' for binary mode, or 'rt', 'at', 'wt', or 'xt' for text mode. The default is 'rb'.
 
-## base64 [3]
+## base64 [3] (only used in midterm)
 
 The base64 module provides functions for encoding binary data to printable ASCII characters and decoding such encodings back to binary data. 
 
@@ -58,7 +58,7 @@ This library provides a pure Python interface to the Raspberry Pi camera module.
 
 picamera.capture(_output_, _resize=None_, _quality=85_) - This function captures an image and stores it in _output_. The _resize_ argument must be a two element tuple that specifies the width and height of the image. The _quality_ argument defines the quality of the jpeg encoder as an integer from 1 to 100. _Quality_ is set at 85 by default.
 
-## Pillow [6]
+## Pillow [6] (only used in midterm)
 
 Pillow is a python imaging library. The program uses the _Image_ module to open and load images.
 
@@ -67,6 +67,8 @@ Pillow is a python imaging library. The program uses the _Image_ module to open 
 PIL.Image.open(_fp_) - The argument _fp_ is the filename. The function returns an Image object.
 
 Image.show() - Displays the Image object and opens it in the given operating systems default image viewer.
+
+## Pygame (added for final)
 
 
 
