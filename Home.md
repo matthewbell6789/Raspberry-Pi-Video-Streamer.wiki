@@ -8,6 +8,7 @@ There are a lot of potential uses for a wireless video streaming device, namely:
 * Security Systems
 * Surveillance Systems
 * Motion Sensors
+* POV Cameras for Drones or RC Cars
 
 All of these options would be a great use for a small wireless video streaming device.
 
