@@ -1,4 +1,4 @@
-This project utilizes several libraries, four internal libraries as part of Python 3.6, and two external libraries. This section will go over the parts of each library that are used in the Python code.
+This project utilizes several libraries, four internal libraries as part of Python 3.6, and three external libraries. This section will go over the parts of each library that are used in the Python code.
 
 # Internal Libraries
 ## socket [1]
@@ -70,7 +70,23 @@ Image.show() - Displays the Image object and opens it in the given operating sys
 
 ## Pygame [7] (added for final)
 
+Pygame is an open source library in python that can be used to create multimedia applications like games and interactive apps.
 
+### From the Pygame library, the programs use the following functions:
+
+pygame.init() - Initializes the pygame modules.
+ 
+gameDisplay = pygame.display.set_mode(resolution) - Sets the resolution of the display and returns a Surface object. Surface objects are used to represent images.
+
+pygame.display.set_caption('Python Video Streamer') - Sets the caption on the display.
+
+picture = pygame.image.load('image.jpg') - Loads in the picture and creates a Surface object.
+
+pygame.event.peek() - Looks to see if there are any events in event queue of the input type.
+
+gameDisplay.blit(picture, (0, 0)) - Sets the location of a Surface in the game display.
+
+pygame.display.flip() - Refreshes the game display.
 
 
 ## Library References
