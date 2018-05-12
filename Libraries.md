@@ -19,6 +19,8 @@ socket.recv(_bufsize_) - Receive data from the socket. The return value is a byt
 
 socket.send(_bytes_) - Send data to the socket. The socket must be connected to a remote socket.
 
+socket.sendall(_bytes_) - Send data to the socket. Different from socket.send(), this function continues to send data until all the bytes have been send or an error occurs.
+
 ## gzip [2] (only used in midterm)
 
 The gzip module is used as an interface to compress and decompress files.
