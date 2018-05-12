@@ -6,7 +6,9 @@ The second major change was to add a loop that would combine all of the transmit
 
 ## Displaying Images
 
-Now that I was able to send larger images between the server and the client I needed a way to display them that was better than simply opening up a picture window for each new image sent.
+Now that I was able to send larger images between the server and the client I needed a way to display them that was better than simply opening up a picture window for each new image sent. I found a library called Pygame that has been designed for use to create multimedia applications like games. I did not need a lot of interaction but the library is perfect for loading an image into a display window and then refreshing the window to display a new image. The main functions I used to load images and refresh the display are: "pygame.image.load()", "Surface.blit()" and "pygame.display.flip()".
+
+
 
 ## Optimization
 
