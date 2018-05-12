@@ -78,7 +78,7 @@ Pygame is an open source library in python that can be used to create multimedia
 
 pygame.init() - Initializes the pygame modules.
  
-gameDisplay = pygame.display.set_mode(resolution) - Sets the resolution of the display and returns a Surface object. Surface objects are used to represent images.
+gameDisplay = pygame.display.set_mode(resolution) - Sets the resolution of the display and returns a Surface object set to be called gameDisplay. Surface objects are used to represent images.
 
 pygame.display.set_caption('Python Video Streamer') - Sets the caption on the display.
 
@@ -86,7 +86,7 @@ picture = pygame.image.load('image.jpg') - Loads in the picture and creates a Su
 
 pygame.event.peek() - Looks to see if there are any events in event queue of the input type.
 
-gameDisplay.blit(picture, (0, 0)) - Sets the location of a Surface in the game display.
+Surface.blit(picture, (0, 0)) - Sets the location of a Surface in the game display.
 
 pygame.display.flip() - Refreshes the game display.
 
