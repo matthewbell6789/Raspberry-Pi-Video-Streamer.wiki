@@ -21,7 +21,10 @@ This video streaming device works by:
 
 ## Video Demos
 
-
+Midterm Demo:
 
 https://www.youtube.com/watch?v=qsVpvSTfRnY
 
+Final Project Demo:
+
+https://youtu.be/W8hBRJdEFV8
